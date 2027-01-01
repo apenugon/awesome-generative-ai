@@ -247,6 +247,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [fal](https://fal.ai/) - A developer platform for accessing and deploying image, video, audio, and 3D generation models.
 - [REA (Reverse Engineer Anything)](https://rea.tools/) - Connects coding agents to reverse-engineering tools through MCP to analyze binaries, applications, and runtime behavior. [#opensource](https://github.com/morluto/rea)
 - [RocketRide](https://github.com/rocketride-org/rocketride-server) - A runtime for building, testing, and deploying AI agents and pipelines through SDKs, a CLI, and MCP. #opensource
+- [ChronoVM](https://chronovm.com/) - Bare-metal AMD Zen 5 Linux 6.12 KVM microVM cloud for parallel AI agent swarms, featuring ~12.5 ms public TTI, 11.45 ms live memory+disk CoW forks, 50 ms 3-way Merkle merges, elastic 1–32 vCPU scaling, $0/hr idle freeze, open Python/TypeScript SDKs, and hosted MCP.
 
 ### Playgrounds
 
